@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="com.campusconnect.frontend.controller.SignupController"
+      minWidth="400" minHeight="350" prefWidth="500" prefHeight="450" styleClass="signup-root">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="Sign Up" style="-fx-font-size: 24;"/>
+    <TextField fx:id="usernameField" promptText="Name" minWidth="250"/>
+    <TextField fx:id="emailField" promptText="Email" minWidth="250"/>
+    <PasswordField fx:id="passwordField" promptText="Password" minWidth="250"/>
+    <PasswordField fx:id="confirmPasswordField" promptText="Confirm Password" minWidth="250"/>
+    <Button fx:id="signupButton" text="Sign Up" onAction="#handleSignup" minWidth="150"/>
+    <Label fx:id="errorLabel" textFill="RED" wrapText="true" minWidth="250"/>
+    <Hyperlink fx:id="loginLink" text="Already have an account? Login" onAction="#navigateToLogin" minWidth="250"/>
+</VBox> 

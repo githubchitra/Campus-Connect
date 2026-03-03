@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.campusconnect.frontend.controller.AskQuestionController"
+      spacing="10">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="Ask a Question" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    <Label text="Title:"/>
+    <TextField fx:id="titleField" promptText="Enter your question title"/>
+    <Label text="Content:"/>
+    <TextArea fx:id="contentArea" promptText="Enter your question details" prefRowCount="5" wrapText="true"/>
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button fx:id="cancelButton" text="Cancel" onAction="#handleCancel"/>
+        <Button fx:id="submitButton" text="Submit" onAction="#handleSubmit" defaultButton="true"/>
+    </HBox>
+</VBox> 

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="20" xmlns:fx="http://javafx.com/fxml" fx:controller="com.campusconnect.frontend.controller.EditQuestionController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Edit Question" style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+
+    <VBox spacing="10" style="-fx-background-color: #f8f9fa; -fx-padding: 15; -fx-background-radius: 5;">
+        <Label text="Title" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+        <TextField fx:id="titleField" promptText="Enter question title"/>
+        
+        <Label text="Description" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+        <TextArea fx:id="contentArea" promptText="Enter question description" prefRowCount="5" wrapText="true"/>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="saveButton" text="Save Changes" onAction="#handleSave" style="-fx-background-color: #28a745; -fx-text-fill: white;"/>
+        <Button fx:id="cancelButton" text="Cancel" onAction="#handleCancel" style="-fx-background-color: #6c757d; -fx-text-fill: white;"/>
+    </HBox>
+
+    <Label fx:id="errorLabel" style="-fx-text-fill: red;"/>
+</VBox> 

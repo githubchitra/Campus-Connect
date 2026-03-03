@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Text?>
+
+<VBox spacing="20" xmlns:fx="http://javafx.com/fxml" fx:controller="com.campusconnect.frontend.controller.QuestionDetailController"
+      minWidth="700" minHeight="500" prefWidth="800" prefHeight="600" styleClass="question-detail-root">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Question Section -->
+    <VBox spacing="10" style="-fx-background-color: #f8f9fa; -fx-padding: 15; -fx-background-radius: 5;" minWidth="400" maxWidth="700">
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <Label fx:id="titleLabel" style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+        </HBox>
+        <Label fx:id="descriptionLabel" wrapText="true" style="-fx-font-size: 16;"/>
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <Label fx:id="authorLabel" style="-fx-font-size: 14;"/>
+            <Label fx:id="dateLabel" style="-fx-font-size: 14;"/>
+            <Label fx:id="upvotesLabel" style="-fx-font-size: 14;"/>
+        </HBox>
+    </VBox>
+
+    <!-- Answer Section -->
+    <ListView fx:id="answersList" VBox.vgrow="ALWAYS" minWidth="400" maxWidth="700" prefHeight="300"/>
+    
+    <!-- Add Answer Section -->
+    <VBox spacing="10" minWidth="400" maxWidth="700">
+        <TextArea fx:id="answerArea" promptText="Your answer" prefRowCount="3" minWidth="300" minHeight="100"/>
+        <Button fx:id="submitAnswerButton" text="Submit Answer" onAction="#handleSubmitAnswer" minWidth="150"/>
+    </VBox>
+
+    <!-- Action Buttons -->
+    <HBox spacing="10" alignment="CENTER" minWidth="400" maxWidth="700">
+        <Button text="Edit Question" onAction="#handleEditQuestion" style="-fx-background-color: #17a2b8; -fx-text-fill: white;" minWidth="120" minHeight="40"/>
+        <Button fx:id="deleteButton" text="Delete Question" onAction="#handleDelete" style="-fx-background-color: #dc3545; -fx-text-fill: white;" minWidth="120" minHeight="40"/>
+        <Button text="Back to Home" onAction="#handleBack" style="-fx-background-color: #6c757d; -fx-text-fill: white;" minWidth="120" minHeight="40"/>
+    </HBox>
+
+    <Label fx:id="errorLabel" textFill="RED" wrapText="true" minWidth="400" maxWidth="700"/>
+</VBox> 

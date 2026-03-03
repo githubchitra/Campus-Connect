@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\src",
+    "\\backend\\src\\main",
+    "\\backend\\src\\main\\java",
+    "\\backend\\src\\main\\java\\com",
+    "\\backend\\src\\main\\java\\com\\campusconnect",
+    "\\backend\\src\\main\\java\\com\\campusconnect\\backend",
+    "\\backend\\src\\main\\java\\com\\campusconnect\\backend\\model",
+    "\\backend\\src\\main\\java\\com\\campusconnect\\backend\\service"
+  ],
+  "PreviewInSolutionExplorer": false
+}
